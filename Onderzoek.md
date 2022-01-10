@@ -9,7 +9,7 @@ Na wat onderzoek zijn we samen tot de conclusie gekomen dat GSAP het beste hulpm
 
 ## Onderzoek Danny
 
-_Werken met GSAP:_
+#### Werken met GSAP:
 Om aan de slag te gaan met GSAP in jouw code kan je voor 3 opties kiezen, namelijk het toevoegen via CDN, NPM of als ZIP. Persoonlijk spreken de CDN en NPM optie mij het meeste aan en vandaar dat ik deze even toelicht. Om GSAP via CDN toe te voegen aan jouw bestand, maak je gebruikt van een _<script>_ tag. Vervolgens voeg je aan de _src_ attribute de volgende link toe: `https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js`. Wanneer je ervoor kiest om GSAP met NPM toe te voegen, kan je simpelweg de volgende regel in jouw terminal schrijven: `npm install gsap`. Greensock raadt zelf aan om de CDN versie te gebruiken, omdat deze het breedst is en erg snel werkt.
 
 
